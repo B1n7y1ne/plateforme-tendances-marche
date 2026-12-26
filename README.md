@@ -4,6 +4,31 @@ Application web qui contrôle des relevés de prix, calcule des moyennes mobiles
 changements de tendance et repère les jours inhabituels. Elle décrit le passé : elle ne fournit ni
 prévision ni conseil d'investissement.
 
+## Aperçu
+
+![Page Marché : évolution d'un actif et résumé des cinq actifs suivis](docs/captures/01_marche.png)
+
+| Analyse d'un actif | Comparaison de deux seuils |
+|---|---|
+| ![Prix, moyennes mobiles, volumes et signaux d'un actif](docs/captures/02_analyse.png) | ![Écart entre les moyennes et signaux à deux seuils](docs/captures/03_seuils.png) |
+
+| Simulation en direct | Anomalies IA |
+|---|---|
+| ![Historique rejoué jour par jour avec la liste des alertes](docs/captures/04_simulation.png) | ![Jours inhabituels repérés par le modèle et par la règle simple](docs/captures/05_anomalies_ia.png) |
+
+| Qualité des données | Rapports et alertes |
+|---|---|
+| ![Lignes rejetées avec leur motif](docs/captures/06_donnees.png) | ![Liste des fichiers créés](docs/captures/07_rapports.png) |
+
+<details>
+<summary>Thème clair</summary>
+
+![Page Marché avec le thème clair](docs/captures/08_theme_clair.png)
+
+</details>
+
+Les captures montrent les données de démonstration, qui sont fictives.
+
 ## Fonctions
 
 | Page | Contenu |
@@ -99,7 +124,7 @@ interface/         interface React et TypeScript ; dist/ contient la version com
 donnees/           données de démonstration et exemples d'import
 sorties/           rapports et journal des alertes
 tests/             tests automatisés
-docs/              méthode et limites, tableau des tests, exemples d'exports
+docs/              méthode et limites, tableau des tests, captures, exemples d'exports
 ```
 
 ## Développement
