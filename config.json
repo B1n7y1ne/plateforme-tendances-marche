@@ -1,0 +1,14 @@
+{
+  "moyenne_courte": 5,
+  "moyenne_longue": 10,
+  "seuil_a": 0.5,
+  "seuil_b": 2.0,
+  "variation_notable": 4.0,
+  "signal_bref": 5,
+  "part_anomalies": 5.0,
+  "nb_arbres": 100,
+  "ignorer_week_ends": false,
+  "graine": 24,
+  "email_expediteur": "plateforme@example.com",
+  "email_destinataire": "equipe@example.com"
+}

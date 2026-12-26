@@ -1,0 +1,6 @@
+.venv
+node_modules
+**/__pycache__
+sorties
+journaux
+donnees/import_courant.json

@@ -1,0 +1,245 @@
+[
+  {
+    "actif": "Aurora Énergie",
+    "periodes": "5/10",
+    "date": "2026-08-31",
+    "type": "baissier",
+    "seuil": 0.5,
+    "prix": 88.17,
+    "ecart": -0.7469068932
+  },
+  {
+    "actif": "Aurora Énergie",
+    "periodes": "5/10",
+    "date": "2026-10-15",
+    "type": "haussier",
+    "seuil": 0.5,
+    "prix": 73.43,
+    "ecart": 0.9506052516
+  },
+  {
+    "actif": "Aurora Énergie",
+    "periodes": "5/10",
+    "date": "2026-10-23",
+    "type": "baissier",
+    "seuil": 0.5,
+    "prix": 71.35,
+    "ecart": -0.6009034272
+  },
+  {
+    "actif": "Aurora Énergie",
+    "periodes": "5/10",
+    "date": "2026-11-01",
+    "type": "haussier",
+    "seuil": 0.5,
+    "prix": 74.38,
+    "ecart": 0.8983201691
+  },
+  {
+    "actif": "Boréal Café",
+    "periodes": "5/10",
+    "date": "2026-08-30",
+    "type": "haussier",
+    "seuil": 0.5,
+    "prix": 12.97,
+    "ecart": 1.0086569772
+  },
+  {
+    "actif": "Boréal Café",
+    "periodes": "5/10",
+    "date": "2026-09-10",
+    "type": "baissier",
+    "seuil": 0.5,
+    "prix": 12.88,
+    "ecart": -0.8986260676
+  },
+  {
+    "actif": "Boréal Café",
+    "periodes": "5/10",
+    "date": "2026-09-18",
+    "type": "haussier",
+    "seuil": 0.5,
+    "prix": 13.36,
+    "ecart": 0.6792099305
+  },
+  {
+    "actif": "Boréal Café",
+    "periodes": "5/10",
+    "date": "2026-09-26",
+    "type": "baissier",
+    "seuil": 0.5,
+    "prix": 13.11,
+    "ecart": -0.7713989022
+  },
+  {
+    "actif": "Boréal Café",
+    "periodes": "5/10",
+    "date": "2026-10-23",
+    "type": "haussier",
+    "seuil": 0.5,
+    "prix": 11.54,
+    "ecart": 0.6128523901
+  },
+  {
+    "actif": "Boréal Café",
+    "periodes": "5/10",
+    "date": "2026-10-27",
+    "type": "baissier",
+    "seuil": 0.5,
+    "prix": 11.21,
+    "ecart": -0.7291575156
+  },
+  {
+    "actif": "Boréal Café",
+    "periodes": "5/10",
+    "date": "2026-11-09",
+    "type": "haussier",
+    "seuil": 0.5,
+    "prix": 11.44,
+    "ecart": 0.5686433794
+  },
+  {
+    "actif": "Boréal Café",
+    "periodes": "5/10",
+    "date": "2026-11-16",
+    "type": "baissier",
+    "seuil": 0.5,
+    "prix": 10.57,
+    "ecart": -1.257635645
+  },
+  {
+    "actif": "Boréal Café",
+    "periodes": "5/10",
+    "date": "2026-11-24",
+    "type": "haussier",
+    "seuil": 0.5,
+    "prix": 11.31,
+    "ecart": 1.7872025188
+  },
+  {
+    "actif": "Boréal Café",
+    "periodes": "5/10",
+    "date": "2026-12-03",
+    "type": "baissier",
+    "seuil": 0.5,
+    "prix": 11.05,
+    "ecart": -0.8134441763
+  },
+  {
+    "actif": "Cobalt Métaux",
+    "periodes": "5/10",
+    "date": "2026-08-25",
+    "type": "baissier",
+    "seuil": 0.5,
+    "prix": 240.98,
+    "ecart": -0.6762834666
+  },
+  {
+    "actif": "Cobalt Métaux",
+    "periodes": "5/10",
+    "date": "2026-09-08",
+    "type": "haussier",
+    "seuil": 0.5,
+    "prix": 245.95,
+    "ecart": 0.7251493077
+  },
+  {
+    "actif": "Cobalt Métaux",
+    "periodes": "5/10",
+    "date": "2026-09-15",
+    "type": "baissier",
+    "seuil": 0.5,
+    "prix": 243.76,
+    "ecart": -0.5746985489
+  },
+  {
+    "actif": "Cobalt Métaux",
+    "periodes": "5/10",
+    "date": "2026-09-29",
+    "type": "haussier",
+    "seuil": 0.5,
+    "prix": 252.42,
+    "ecart": 0.780756645
+  },
+  {
+    "actif": "Cobalt Métaux",
+    "periodes": "5/10",
+    "date": "2026-11-01",
+    "type": "baissier",
+    "seuil": 0.5,
+    "prix": 288.53,
+    "ecart": -0.7635241241
+  },
+  {
+    "actif": "Delta Textile",
+    "periodes": "5/10",
+    "date": "2026-09-29",
+    "type": "haussier",
+    "seuil": 0.5,
+    "prix": 42.21,
+    "ecart": 0.5172250166
+  },
+  {
+    "actif": "Delta Textile",
+    "periodes": "5/10",
+    "date": "2026-11-19",
+    "type": "baissier",
+    "seuil": 0.5,
+    "prix": 45.4,
+    "ecart": -0.6204981342
+  },
+  {
+    "actif": "Écume Tech",
+    "periodes": "5/10",
+    "date": "2026-08-22",
+    "type": "haussier",
+    "seuil": 0.5,
+    "prix": 131.37,
+    "ecart": 0.683876242
+  },
+  {
+    "actif": "Écume Tech",
+    "periodes": "5/10",
+    "date": "2026-08-27",
+    "type": "baissier",
+    "seuil": 0.5,
+    "prix": 125.53,
+    "ecart": -0.9759712412
+  },
+  {
+    "actif": "Écume Tech",
+    "periodes": "5/10",
+    "date": "2026-10-02",
+    "type": "haussier",
+    "seuil": 0.5,
+    "prix": 112.57,
+    "ecart": 0.9766438629
+  },
+  {
+    "actif": "Écume Tech",
+    "periodes": "5/10",
+    "date": "2026-10-25",
+    "type": "baissier",
+    "seuil": 0.5,
+    "prix": 117.45,
+    "ecart": -0.6235302793
+  },
+  {
+    "actif": "Écume Tech",
+    "periodes": "5/10",
+    "date": "2026-10-29",
+    "type": "haussier",
+    "seuil": 0.5,
+    "prix": 129.48,
+    "ecart": 0.9729118728
+  },
+  {
+    "actif": "Écume Tech",
+    "periodes": "5/10",
+    "date": "2026-11-06",
+    "type": "baissier",
+    "seuil": 0.5,
+    "prix": 128.27,
+    "ecart": -1.050544194
+  }
+]

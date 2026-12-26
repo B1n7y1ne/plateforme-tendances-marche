@@ -1,0 +1,8 @@
+﻿Ligne;Actif;Contenu;Motif
+152;Écume Tech;2026-08-32,Écume Tech,124.99,10628;date invalide : 2026-08-32 (attendu : AAAA-MM-JJ)
+169;Boréal Café;2026-09-04,Boréal Café,,14047;valeur manquante : prix
+203;Boréal Café;2026-09-11,Boréal Café,12.54,20784;doublon identique
+248;Delta Textile;2026-09-20,Delta Textile,abc,7952;prix non numérique : abc
+341;Aurora Énergie;2026-10-10,Aurora Énergie,-81.20,4553;prix négatif : -81.20
+415;Cobalt Métaux;2026-10-25,Cobalt Métaux,299.21,2587;doublon contradictoire : le premier relevé est conservé
+430;Cobalt Métaux;2026-10-28,Cobalt Métaux,295.08,-150;volume négatif : -150

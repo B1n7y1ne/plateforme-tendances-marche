@@ -1,0 +1,15 @@
+services:
+  tendances:
+    build: .
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:8024:8024"
+    volumes:
+      - donnees:/app/donnees
+      - sorties:/app/sorties
+      - journaux:/app/journaux
+
+volumes:
+  donnees:
+  sorties:
+  journaux:
